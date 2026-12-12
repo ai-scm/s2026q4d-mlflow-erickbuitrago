@@ -1,0 +1,38 @@
+# Entornos locales
+.venv/
+mlflow-tutorial/.venv/
+mlflow-tutorial/venv/
+mlflow-tutorial/env/
+venv/
+env/
+
+# Archivos temporales de Python
+__pycache__/
+mlflow-tutorial/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Archivos temporales del editor y del sistema
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Registros y archivos temporales
+*.log
+*.tmp
+
+# Archivos temporales de SQLite
+mlflow-tutorial/mlflow.db-shm
+mlflow-tutorial/mlflow.db-wal
+mlflow-tutorial/mlflow.db-journal
+
+# Datos y modelos generados por el tutorial
+# Se conservan mlflow-tutorial/clf-model/, mlflow-tutorial/test.csv,
+# mlflow-tutorial/mlruns/, mlflow-tutorial/mlflow-artifact-root/
+# y mlflow-tutorial/mlflow.db como evidencia de pruebas y entrenamientos.
